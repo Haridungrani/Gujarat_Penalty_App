@@ -1,10 +1,13 @@
 import 'package:flutter/material.dart';
 
+import 'detail.dart';
+
 class BikerulePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       // backgroundColor: Colors.orange.shade50,
+      backgroundColor: Colors.white,
       appBar: AppBar(
         backgroundColor: Colors.orange,
         title: Text('Bike Rules'),
@@ -23,6 +26,14 @@ class BikerulePage extends StatelessWidget {
                         border: Border.all(
                             style: BorderStyle.solid, color: Colors.orange,width: 2),borderRadius: BorderRadius.circular(13)),
                   ),
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                          builder: (context) => DetailPage()),
+                    );
+
+                  },
                 ),
                 SizedBox(height: 10,),
                 GestureDetector(

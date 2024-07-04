@@ -1,12 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:gujarat_penalty_app/screens/e-memo/ehome..dart';
 import 'package:gujarat_penalty_app/screens/traffic%20fines/thome.dart';
+import 'package:gujarat_penalty_app/screens/traffic%20fines/trafficsign.dart';
 
 class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      // backgroundColor: Colors.orange.shade50,
+      backgroundColor: Colors.white,
       appBar: AppBar(
         backgroundColor: Colors.orange,
         title: Text('Gujarat Traffic Penalty App'),
@@ -235,6 +236,7 @@ class HomePage extends StatelessWidget {
                           borderRadius:
                           BorderRadiusDirectional.all(Radius.circular(20))),
                     ),
+
                   ),
                 ],
               ),

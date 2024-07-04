@@ -1,12 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:gujarat_penalty_app/screens/e-memo/ehome..dart';
 import 'package:gujarat_penalty_app/screens/traffic%20fines/bikerule.dart';
+import 'package:gujarat_penalty_app/screens/traffic%20fines/rikshawrule.dart';
+import 'package:gujarat_penalty_app/screens/traffic%20fines/trafficsign.dart';
+import 'package:gujarat_penalty_app/screens/traffic%20fines/truckrule.dart';
+
+import 'carrule.dart';
 
 class ThomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       // backgroundColor: Colors.orange.shade50,
+      backgroundColor: Colors.white,
       appBar: AppBar(
         backgroundColor: Colors.orange,
         title: Text('Penalty Charges'),
@@ -91,6 +97,14 @@ class ThomePage extends StatelessWidget {
                           borderRadius:
                           BorderRadiusDirectional.all(Radius.circular(20))),
                     ),
+                    onTap: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                            builder: (context) => CarrulePage()),
+                      );
+
+                    },
                   ),
                 ],
               ),
@@ -127,6 +141,14 @@ class ThomePage extends StatelessWidget {
                           borderRadius:
                           BorderRadiusDirectional.all(Radius.circular(20))),
                     ),
+                    onTap: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                            builder: (context) => RikshawrulePage()),
+                      );
+
+                    },
                   ),
                   SizedBox(
                     width: 38,
@@ -159,6 +181,14 @@ class ThomePage extends StatelessWidget {
                           borderRadius:
                           BorderRadiusDirectional.all(Radius.circular(20))),
                     ),
+                    onTap: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                            builder: (context) => TruckrulePage()),
+                      );
+
+                    },
                   ),
                 ],
               ),
@@ -227,6 +257,14 @@ class ThomePage extends StatelessWidget {
                           borderRadius:
                           BorderRadiusDirectional.all(Radius.circular(20))),
                     ),
+                    onTap: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                            builder: (context) => TrafficsignPage()),
+                      );
+
+                    },
                   ),
                 ],
               ),
